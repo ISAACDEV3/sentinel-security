@@ -1,0 +1,5 @@
+sentinel
+sentinel.exe
+*.o
+logs/*.log
+.DS_Store
